@@ -1,22 +1,7 @@
 {
-  "generated_at": "2026-12-06T17:02:15.550229-08:00",
+  "generated_at": "2026-12-07T01:43:02.171917-08:00",
   "calendar_id": "6275cc80dd5d91174efcd894cb5f3d571762ccdc852eb62972a631c1bb124ee5@group.calendar.google.com",
   "events": [
-    {
-      "id": "75hj4d336sp3ebb371i34b9k70omcb9oclhj0bb674p62oj16lh34e3674@google.com",
-      "summary": "Tree House Trio - Elmira Grange",
-      "project": "Tree House Trio",
-      "title": "Elmira Grange",
-      "venue": "",
-      "location": "Elmira Grange, 88764 Sprague St, Elmira, OR 97437, USA",
-      "description": "",
-      "start": "2026-12-05T17:00:00-08:00",
-      "end": "2026-12-05T20:00:00-08:00",
-      "all_day": false,
-      "url": "https://calendar.google.com/calendar/embed?src=6275cc80dd5d91174efcd894cb5f3d571762ccdc852eb62972a631c1bb124ee5%40group.calendar.google.com&ctz=America%2FLos_Angeles",
-      "image": "",
-      "fallback_image": "trio-current.webp"
-    },
     {
       "id": "copjce3569ijcb9jc4o62b9k6kq64b9o6comab9ocgpj0d9pc4o66c32cc@google.com",
       "summary": "Cooper - McKenzie General Store",
