@@ -1,7 +1,22 @@
 {
-  "generated_at": "2026-12-28T02:08:51.256709-08:00",
+  "generated_at": "2026-12-28T12:47:54.889232-08:00",
   "calendar_id": "6275cc80dd5d91174efcd894cb5f3d571762ccdc852eb62972a631c1bb124ee5@group.calendar.google.com",
   "events": [
+    {
+      "id": "60qjeob560q30bb1cgp32b9k74rm2bb2c5j38b9pcorm4dj16gs6ae36c4@google.com",
+      "summary": "THT @ Our Third Space",
+      "project": "Cooper Morris",
+      "title": "THT",
+      "venue": "Our Third Space",
+      "location": "Our Third Space, 24993 E Broadway Ave, Veneta, OR 97487, USA",
+      "description": "Ring in the New Year at Our Third Space in downtown Veneta with an interactive Murder Mystery, live music from Tree House Trio, games, and a midnight champagne or sparkling cider toast. \n\nThe mystery runs about 9:00–10:30 p.m. — arrive at 9 p.m. to receive a character role (you can opt out). Fancy, Great Gatsby-style dress is encouraged but not required. $15 in advance, $20 at the door.\n\nTicket sales are live and going quickly! Get yours now:\nhttps://www.ourthirdspaceveneta.com/events/nye-murder-mystery-party",
+      "start": "2026-12-31T21:00:00-08:00",
+      "end": "2027-01-01T00:00:00-08:00",
+      "all_day": false,
+      "url": "https://calendar.google.com/calendar/embed?src=6275cc80dd5d91174efcd894cb5f3d571762ccdc852eb62972a631c1bb124ee5%40group.calendar.google.com&ctz=America%2FLos_Angeles",
+      "image": "",
+      "fallback_image": "solo-closeup.webp"
+    },
     {
       "id": "copjce3569ijcb9jc4o62b9k6kq64b9o6comab9ocgpj0d9pc4o66c32cc@google.com",
       "summary": "Cooper - McKenzie General Store",
